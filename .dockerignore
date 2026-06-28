@@ -1,0 +1,10 @@
+.venv/
+**/__pycache__/
+*.pyc
+.git/
+frontend/node_modules/
+frontend/dist/
+backend/rag/chroma/
+backend/data/*.db
+backend/.env
+.cursor/

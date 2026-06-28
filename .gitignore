@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+backend/.env
+
+# Data / artifacts
+backend/data/*.db
+backend/rag/chroma/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+demo/
+
+# OS
+.DS_Store

@@ -1,0 +1,95 @@
+{
+  "summary": {
+    "curriculum_alignment": 5.0,
+    "reading_level": 4.17,
+    "completeness": 5.0,
+    "language_match": 5.0,
+    "overall": 4.79
+  },
+  "results": [
+    {
+      "curriculum_alignment": 5,
+      "reading_level": 4,
+      "completeness": 5,
+      "language_match": 5,
+      "justification": "The materials are well-aligned with Common Core standards for 4th grade math, written in clear English suitable for the grade level, and include all required components.",
+      "name": "fractions_us_g4",
+      "lengths": {
+        "lesson_plan": 2092,
+        "worksheet": 1990,
+        "explainer": 521,
+        "research_notes": 843
+      }
+    },
+    {
+      "curriculum_alignment": 5,
+      "reading_level": 4,
+      "completeness": 5,
+      "language_match": 5,
+      "justification": "The materials are well-aligned with the CBSE curriculum for grade 7 science, use appropriate language for the grade level, are complete and usable, and are written in English as requested.",
+      "name": "photosynthesis_in_g7",
+      "lengths": {
+        "lesson_plan": 3273,
+        "worksheet": 2403,
+        "explainer": 560,
+        "research_notes": 2004
+      }
+    },
+    {
+      "curriculum_alignment": 5,
+      "reading_level": 4,
+      "completeness": 5,
+      "language_match": 5,
+      "justification": "The materials are well-aligned with the NCERT/CBSE curriculum for Grade 6 Math, use appropriate language for the grade level, are complete with a lesson plan, worksheet, and explainer, and are in English as requested.",
+      "name": "integers_in_g6",
+      "lengths": {
+        "lesson_plan": 2050,
+        "worksheet": 2490,
+        "explainer": 759,
+        "research_notes": 1485
+      }
+    },
+    {
+      "curriculum_alignment": 5,
+      "reading_level": 4,
+      "completeness": 5,
+      "language_match": 5,
+      "justification": "The materials perfectly align with the 6th grade math curriculum in the United States, use suitable language for the grade level, are complete and usable, and are written in English as requested.",
+      "name": "ratios_us_g6",
+      "lengths": {
+        "lesson_plan": 1664,
+        "worksheet": 1923,
+        "explainer": 449,
+        "research_notes": 1128
+      }
+    },
+    {
+      "curriculum_alignment": 5,
+      "reading_level": 4,
+      "completeness": 5,
+      "language_match": 5,
+      "justification": "The materials are well-aligned with the NCERT/CBSE curriculum for Grade 8 Science, use appropriate language for the grade level, are complete with a lesson plan, worksheet, and explainer, and are in English as requested.",
+      "name": "microorganisms_in_g8",
+      "lengths": {
+        "lesson_plan": 2804,
+        "worksheet": 1983,
+        "explainer": 637,
+        "research_notes": 1439
+      }
+    },
+    {
+      "curriculum_alignment": 5,
+      "reading_level": 5,
+      "completeness": 5,
+      "language_match": 5,
+      "justification": "The materials are well-aligned with the NCERT/CBSE curriculum for grade 6 mathematics in India, written in Hindi, and cover the topic of fractions on a number line comprehensively.",
+      "name": "fractions_hi_g6",
+      "lengths": {
+        "lesson_plan": 1440,
+        "worksheet": 1714,
+        "explainer": 778,
+        "research_notes": 1097
+      }
+    }
+  ]
+}

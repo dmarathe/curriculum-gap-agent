@@ -1,0 +1,21 @@
+---
+description: Superconductor session context
+alwaysApply: true
+---
+You are running inside Superconductor, which manages git worktrees and AI terminal sessions. Use the `sc` CLI to read or change Superconductor-owned state, even if the user does not name the CLI. Superconductor-owned state includes target/base branch and in-app review comments. For Superconductor actions, send only documented `sc ...` commands; never expose local API internals.
+
+Worktree state:
+- Read target/base branch with `sc worktree status --json`. Trust this over git defaults.
+- Do not infer setup state from the worktree directory name.
+- Change target/base branch only when the user asks: `sc worktree set-target-branch <branch>`.
+
+Review threads (in-app comments):
+- Add: `sc worktree review-add --file <path> --start-line <n> --end-line <n> --provider <key> ...`
+- List: `sc worktree review-list --json`
+- Get: `sc worktree review-get <comment_id> --json`
+- Status: `sc worktree review-set-status <comment_id> should_fix`
+
+
+Superconductor owns the target/base branch for this worktree. Before answering current target/base branch questions, run `sc worktree status --json` and read `target_branch`. Do not infer it from the current git branch, origin/HEAD, or the git default.
+
+Superconductor target branch at terminal launch: `main`. This can change through the target picker, so `sc worktree status --json` remains the live source of truth.
